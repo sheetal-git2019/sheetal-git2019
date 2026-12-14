@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Sheetal 👋
 
-<!--
-**sheetal-git2019/sheetal-git2019** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Quality Engineering Leader focused on test automation, release quality, and embedded/hardware validation.
 
-Here are some ideas to get you started:
+**Focus areas:** Test automation (Playwright, TypeScript), regression testing, release readiness, CI/CD, hardware and embedded validation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **[engineermind-ai](https://github.com/sheetal-git2019/engineermind-ai)**: software-quality platform (React, TypeScript, Electron), 74 automated tests
+- **[hardware-validation-platform](https://github.com/sheetal-git2019/hardware-validation-platform)**: simulated hardware/software validation framework (Python)
+- **[fpga-bringup-qa](https://github.com/sheetal-git2019/fpga-bringup-qa)**: FPGA UART bring-up validation and regression automation
+- **[TiffiCircle](https://github.com/sheetal-git2019/TiffiCircle)**: buildathon project, neighbourhood home-food sharing app
+
+🔗 [LinkedIn](https://www.linkedin.com/in/sheetal-contractor-67858729)
