@@ -2,7 +2,7 @@
 
 Quality Engineering Leader focused on test automation, release quality, and embedded/hardware validation.
 
-**Focus areas:** Test automation (Playwright, TypeScript), End-to-end feature testing, regression testing, release readiness, CI/CD, hardware and embedded validation
+**Focus areas:** Test strategy and planning · End-to-end feature testing and feature understanding · Test automation (Playwright, TypeScript) · Release readiness · Regression testing · CI/CD · Hardware and embedded validation
 
 ## Projects
 - **[engineermind-ai](https://github.com/sheetal-git2019/engineermind-ai)**: software-quality platform (React, TypeScript, Electron), 74 automated tests
